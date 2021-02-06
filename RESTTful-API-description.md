@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Using this API multiple users can log incomes and outgoings to a single bank account, i.e. a company/organization bank account. It is not necessary to install a program to use this API, it can be accessed through a web browser. The users can make reports of total cash flow over a period of time. All transactions can be divided into subcategories, such as salaries, transportation, etc.
 
 ## Main concepts and relations
 ---
@@ -139,7 +139,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: With this API users can store transactions to the database. Databases have transactions divided into categories. Categories are divided into incomes and expenses and from there into subcategories such as food, salary, gifts etc. Each user has their own transactions and categories. Each user will have a profile page with information about their user account (username, password etc.) Transactions can be looked up based on time frame for example reports about incomes and expenses for the last 30 days.  
+[[https://github.com/jkursula/PWP/blob/master/images/firefox_2021-02-06_15-06-43.png|alt=diagram]]
 
 
 
@@ -180,7 +181,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2:  1. A company accountant fills a form to report a new outgoing. The accountant can also specify possible subcategory of outgoing.
+2.The accountant makes a report of the total planned expenditure of the next 30 days.
+
 
 
 
