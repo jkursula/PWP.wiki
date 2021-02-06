@@ -235,6 +235,6 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |:------: |:----------:|:----------------:|
 |DL1 preparation|Teemu Ikävalko|2H| 
 |DL1 preparation|Tapio Kursula|2H| 
-|DL1 preparation|Essi Paassoja|*insert time here*| 
+|DL1 preparation|Essi Passoja|*insert time here*| 
 |||| 
 |||| 
