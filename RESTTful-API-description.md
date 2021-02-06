@@ -233,8 +233,8 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|DL1 preparation|Teemu Ikävalko|2H| 
+|DL1 preparation|Tapio Kursula|2H| 
+|DL1 preparation|Essi Paassoja|*insert time here*| 
 |||| 
 |||| 
