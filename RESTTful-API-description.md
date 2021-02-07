@@ -234,6 +234,7 @@ database, similarly as in our project. Sage accounting API offers different topi
 accountant needs to find a certain account that was changed after a certain date, using the query parameter updated_or_created_since.
 
 [1] https://www.programmableweb.com/api/sage-accounting-rest-api-v31
+
 [2] https://developer.sage.com/api/accounting/api/
 
 
