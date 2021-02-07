@@ -181,8 +181,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2:  1. A company accountant fills a form to report a new outgoing. The accountant can also specify possible subcategory of outgoing.
-2.The accountant makes a report of the total planned expenditure of the next 30 days.
+:pencil2:  
+1. A company accountant fills a form to report a new outgoing transaction. The accountant can also specify possible subcategory for outgoing transactions.
+
+2. The line manager makes a report of the total planned expenditure for the next 30 days.
 
 
 
@@ -226,8 +228,13 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Sage accounting API is an accounting API, which allows different users to access accounting features. It is a REST API [1], so it uses web services and therefore the web service needs to offer application access to its
+resources in text format, as well as provide support for reading and modification of the resources. REST APIs are useful for fetching information from other sources, in this case the wanted accounting information from the
+database, similarly as in our project. Sage accounting API offers different topics for the user, such as Chart of Accounts [2], which stores common properties for one or more ledger accounts. An example of using CoA is when the
+accountant needs to find a certain account that was changed after a certain date, using the query parameter updated_or_created_since.
 
+[1] https://www.programmableweb.com/api/sage-accounting-rest-api-v31
+[2] https://developer.sage.com/api/accounting/api/
 
 
 ## Resources allocation
@@ -235,6 +242,6 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 |:------: |:----------:|:----------------:|
 |DL1 preparation|Teemu Ikävalko|2H| 
 |DL1 preparation|Tapio Kursula|2H| 
-|DL1 preparation|Essi Passoja|*insert time here*| 
+|DL1 preparation|Essi Passoja|2H| 
 |||| 
 |||| 
