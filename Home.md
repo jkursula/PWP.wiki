@@ -1,6 +1,6 @@
 |**Programmable Web Project** <br/>   *Spring 2021*||
 |:--------------------------------------: |:----| 
-|**Group Number**|   N/A  |                        
+|**Group Number**|   PWP11  |                        
 |**Project title** | Perfectly balanced: A budgeting tool   |                       
 |Author 1 name|  Teemu Ikävalko       |                 
 |Author 2 name|  Tapio Kursula      |                
