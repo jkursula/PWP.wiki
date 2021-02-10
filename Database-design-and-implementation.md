@@ -109,12 +109,33 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+**Transactions table attributes**
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|Transaction ID|Int|Positive integer|ID for transactions|Primary key, Unique, automatically generated|N/A| 
+|Amount transferred|Float|Negative or positive float or integer values, cannot be null|Amount of money transferred between accounts|N/A|N/A| 
+|Date&time|Datetime|Supported range is '1000-01-01 00:00:00' to '9999-12-31 23:59:59'
+|N/A|N/A|N/A|
+|Sender ID|Int|Must be found from User table|User ID|N/A|Foreign key from Sender table|
+|Receiver ID|Int|Must be found from User table|User ID|N/A|Foreign key from Receiver|
+|Category|Int|Must be found from Category table|Category ID|Foreign key|Foreign key from Category table| 
+
+**Category table attributes**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ID|Int|Positive integer|ID of categories|Primary key|Foreign key to Transaction table|
+|Category name|String|N/A|Name of the category of transaction|Unique|N/A|
+
+**User table attributes**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|ID|Int|Positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
+|UserName|String|max length 256|Username for users|Unique, cannot be null|N/A|
+|Password|String|max length 256|Hashed password for users|Unique, cannot be null|N/A|
+|||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
