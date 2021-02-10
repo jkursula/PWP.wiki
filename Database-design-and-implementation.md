@@ -135,6 +135,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |UserName|String|max length 256|Username for users|Unique, cannot be null|N/A|
 |Password|String|max length 256|Hashed password for users|Unique, cannot be null|N/A|
 
+[[https://github.com/jkursula/PWP/blob/master/images/databaserelations.png|alt=diagram2]]
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
