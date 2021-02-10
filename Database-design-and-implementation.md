@@ -126,7 +126,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |ID|Int|Positive integer|ID of categories|Primary key|Foreign key to Transaction table|
-|Category name|String|N/A|Name of the category of transaction|Unique|N/A|
+|Category name|String|N/A|Category name of transaction|Unique|N/A|
 
 **User table attributes**
 
