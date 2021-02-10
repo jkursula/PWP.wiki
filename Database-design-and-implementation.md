@@ -134,7 +134,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |ID|Int|Positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
 |UserName|String|max length 256|Username for users|Unique, cannot be null|N/A|
 |Password|String|max length 256|Hashed password for users|Unique, cannot be null|N/A|
-|||||||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
