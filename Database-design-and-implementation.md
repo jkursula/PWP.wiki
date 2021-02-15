@@ -143,7 +143,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |ID|Int|positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table and User table|
 |IBAN|String|max length 256|International bank account number|Unique,  not null|N/A|
 |Bank name|String|max length 256|Bank name|Not null|N/A|
-|Bank account|Int|positive integers|N/A|Unique|N/A|
 
 [[https://github.com/jkursula/PWP/blob/master/images/databaserelations.png|alt=diagram2]]
 
