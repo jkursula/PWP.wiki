@@ -113,36 +113,35 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Transaction ID|Int|Positive integer|ID for transactions|Primary key, Unique, automatically generated|N/A| 
-|Amount transferred|Float|Negative or positive float or integer values, cannot be null|Amount of money transferred between accounts|N/A|N/A| 
-|Date&time|Datetime|Supported range is '1000-01-01 00:00:00' to '9999-12-31 23:59:59'|N/A|N/A|N/A|
-|Sender ID|Int|Must be found from User table|User ID|N/A|Foreign key from User table|
-|Receiver ID|Int|Must be found from User table|User ID|N/A|Foreign key from User table|
-|Category|Int|Must be found from Category table|Category ID|Foreign key|Foreign key from Category table| 
+|id|Int|Positive integer|ID for transactions|Primary key, Unique, automatically generated|N/A| 
+|price|Float|Negative or positive float or integer values, cannot be null|Amount of money transferred between accounts|N/A|N/A| 
+|dateTime|Datetime|Supported range is '1000-01-01 00:00:00' to '9999-12-31 23:59:59'|N/A|N/A|N/A|
+|sender|Int|Must be found from User table|User ID|N/A|Foreign key from User table|
+|receiver|Int|Must be found from User table|User ID|N/A|Foreign key from User table|
+|category|Int|Must be found from Category table|Category ID|Foreign key|Foreign key from Category table| 
 
 **Category table attributes**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|ID|Int|Positive integer|ID of categories|Primary key|Foreign key to Transaction table|
-|Category name|String|N/A|Category name of transaction|Unique|N/A|
+|id|Int|Positive integer|ID of categories|Primary key|Foreign key to Transaction table|
+|categoryName|String|N/A|Category name of transaction|Unique|N/A|
 
 **User table attributes**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|ID|Int|Positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
-|UserName|String|max length 256|Username for users|Unique, cannot be null|N/A|
-|Password|String|max length 256|Hashed password for users|Unique, cannot be null|N/A|
-
+|id|Int|Positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
+|username|String|max length 256|Username for users|Unique, cannot be null|N/A|
+|password|String|max length 256|Hashed password for users|Unique, cannot be null|N/A|
 
 **Bank account table attributes**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|ID|Int|positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table and User table|
-|IBAN|String|max length 256|International bank account number|Unique,  not null|N/A|
-|Bank name|String|max length 256|Bank name|Not null|N/A|
+|id|Int|positive integers|Unique ID, automatically generated|Unique|Foreign key to Transaction table and User table|
+|iban|String|max length 256|International bank account number|Unique,  not null|N/A|
+|bankName|String|max length 256|Bank name|Not null|N/A|
 
 [[https://github.com/jkursula/PWP/blob/master/images/databaserelations.png|alt=diagram2]]
 
