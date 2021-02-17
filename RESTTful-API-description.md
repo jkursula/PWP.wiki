@@ -228,7 +228,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: Sage accounting API is an accounting API, which allows users to access different accounting features, which can be then integrated to their business applications. Sage API is a REST API [1], so it uses web services and therefore the web service needs to offer application access to its resources in text format, as well as provide support for reading and modification of the resources. REST APIs are useful for fetching information from other sources, in this case the wanted accounting information from the
+:pencil2: Sage accounting API is an accounting API, which allows users to access different accounting features, which can be then integrated into their business applications. Sage API is a REST API [1], so it uses web services and therefore the web service needs to offer application access to its resources in text format, as well as provide support for reading and modification of the resources. REST APIs are useful for fetching information from other sources, in this case the wanted accounting information from the
 database, similarly as in our project. Sage accounting API offers different topics for the user, such as Chart of Accounts [2], which stores common properties for one or more ledger accounts. An example of using CoA is when the
 accountant needs to find a certain account that was changed after a certain date, using the query parameter updated_or_created_since.
 
@@ -243,5 +243,3 @@ accountant needs to find a certain account that was changed after a certain date
 |DL1 preparation|Teemu Ikävalko|2H| 
 |DL1 preparation|Tapio Kursula|2H| 
 |DL1 preparation|Essi Passoja|2H| 
-|||| 
-|||| 
