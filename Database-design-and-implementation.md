@@ -109,6 +109,23 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+**Bank account table attributes**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Int|Positive integer|Unique ID, automatically generated|Unique|Foreign key to Transaction table and User table|
+|iban|String|max length 32|International bank account number|Unique, cannot be null|N/A|
+|bankName|String|max length 64|Bank name|cannot be null|N/A|
+
+**User table attributes**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|Int|Positive integer|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
+|username|String|max length 256|Username for users|Unique, cannot be null|N/A|
+|password|String|max length 64|Hashed password for users|Unique, cannot be null|N/A|
+|bankAccountId|Int|Positive integer|Bank account's ID|cannot be null|N/A|
+
 **Transactions table attributes**
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -127,22 +144,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |id|Int|Positive integer|ID of categories|Primary key|Foreign key to Transaction table|
 |categoryName|String|max length 64|Category name of transaction|Unique|N/A|
 
-**User table attributes**
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Int|Positive integer|Unique ID, automatically generated|Unique|Foreign key to Transaction table|
-|username|String|max length 256|Username for users|Unique, cannot be null|N/A|
-|password|String|max length 64|Hashed password for users|Unique, cannot be null|N/A|
-|bankAccountId|Int|Positive integer|Bank account's ID|cannot be null|N/A|
-
-**Bank account table attributes**
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|Int|Positive integer|Unique ID, automatically generated|Unique|Foreign key to Transaction table and User table|
-|iban|String|max length 32|International bank account number|Unique, cannot be null|N/A|
-|bankName|String|max length 64|Bank name|cannot be null|N/A|
 
 [[https://github.com/jkursula/PWP/blob/master/images/databaserelations.png|alt=diagram2]]
 
