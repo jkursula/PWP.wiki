@@ -282,7 +282,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|DL2 preparation|Tapio Kursula|12H| 
+|DL2 preparation|Tapio Kursula|16H| 
 |DL2 preparation|Teemu Ikävalko|10H| 
 |DL2 preparation|Essi Passoja|10H| 
 |||| 
