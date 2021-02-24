@@ -116,8 +116,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Transaction|              |                      |
+|Transactions|              |                      |
+|User|              |                      |
+|Users|              |                      |
+|BankAccount|              |                      |
+|BankAccounts|              |                      |
+|Category|              |                      |
+|Categories|              |                      |
+|User transactions|              |                      |
+|Transactions with category|              |                      |
 
 
 :pencil2: *Draw here your state machine diagram*
