@@ -85,8 +85,6 @@ You can get a maximum of 25 points after completing this section. More detailed 
 </ol>
 <img src="uploads/448d6edbd82d4784e9aff04dcbb1c60c/Forum_state_diagram.png"></img>
 
-[[https://github.com/jkursula/PWP/blob/master/images/Ex3.png|alt=kuva]]
-
 </bloquote>
 
 </details>
@@ -124,6 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
+[[https://github.com/jkursula/PWP/blob/master/images/Ex3.png|alt=kuva]]
 
 
 ## Uniform interface
