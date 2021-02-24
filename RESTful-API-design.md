@@ -114,17 +114,17 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Transaction|              |                      |
-|Transactions|              |                      |
-|User|              |                      |
-|Users|              |                      |
-|BankAccount|              |                      |
-|BankAccounts|              |                      |
-|Category|              |                      |
-|Categories|              |                      |
-|User transactions|              |                      |
+|  Resource name           | Resource url | Resource description |
+|:------------------------:|:------------:|:--------------------:|
+|Transaction               |              |                      |
+|Transactions              |              |                      |
+|User                      |              |                      |
+|Users                     |              |                      |
+|BankAccount               |              |                      |
+|BankAccounts              |              |                      |
+|Category                  |              |                      |
+|Categories                |              |                      |
+|User transactions         |              |                      |
 |Transactions with category|              |                      |
 
 
