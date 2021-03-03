@@ -171,11 +171,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Transaction               ||||||
+|Transactions              ||||||
+|User                      ||||||
+|Users                     ||||||
+|BankAccount               ||||||
+|BankAccounts              ||||||
+|Category                  ||||||
+|Categories                ||||||
+|User transactions         ||||||
+|Transactions with category||||||
 
 
 
