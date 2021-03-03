@@ -116,13 +116,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name           | Resource url | Resource description |
 |:------------------------:|:------------:|:--------------------:|
-|Transaction               |              |                      |
-|Transactions              |              |                      |
-|User                      |              |                      |
-|Users                     |              |                      |
-|BankAccount               |              |                      |
-|BankAccounts              |              |                      |
-|Category                  |              |                      |
+|Transaction               |/api/transactions/{transaction}/|Single transaction item|
+|Transactions              |/api/transactions/|All transactions|
+|User                      |/api/users/user/|Single user|
+|Users                     |/api/users/|Collection of all users|
+|BankAccount               |/api/bankaccounts/{bankaccount}/|Single bank account|
+|BankAccounts              |/api/bankaccounts|Collection of all bank accounts|
+|Category                  |/api/categories/{category}/|Single category|
 |Categories                |              |                      |
 |User transactions         |              |                      |
 |Transactions with category|              |                      |
