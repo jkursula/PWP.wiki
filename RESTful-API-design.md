@@ -171,7 +171,7 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Transaction item|X|X|-|-|X|
-|Transaction collection|X|-|-|X|X|
+|Transaction collection|X|-|-|X|-|
 |User item|X|X|-|-|X|
 |User collection|X|-|-|X|-|
 |BankAccount item|X|X|-|-|X|
