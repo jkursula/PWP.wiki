@@ -125,7 +125,7 @@ You can get a maximum of 2.5 points after completing this section.
 |Category item|/api/categories/{category}/|Single category|
 |Category collection|/api/categories/|Collection of all categories|
 |Transactions by user|/api/{user}/transactions/|Transactions made by user|
-|Transactions with category|/api/{category}/transactions/|Transactions by category|
+|Transactions in category|/api/{category}/transactions/|Transactions by category|
 
 :pencil2: *Draw here your state machine diagram*
 
@@ -170,16 +170,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Transaction               ||||||
-|Transactions              ||||||
-|User                      ||||||
-|Users                     ||||||
-|BankAccount               ||||||
-|BankAccounts              ||||||
-|Category                  ||||||
-|Categories                ||||||
-|User transactions         ||||||
-|Transactions with category||||||
+|Transaction item||||||
+|Transaction collection||||||
+|User item||||||
+|User collection||||||
+|BankAccount item||||||
+|BankAccount collection||||||
+|Category item||||||
+|Category collection||||||
+|Transactions by user         ||||||
+|Transactions in category||||||
 
 
 
