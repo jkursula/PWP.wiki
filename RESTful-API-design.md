@@ -309,10 +309,9 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-## Resources allocation
+## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|DL3 preparation|Tapio Kursula|3H| 
+|DL3 preparation|Teemu Ikävalko|3H| 
+|DL3 preparation|Essi Passoja|3H| 
