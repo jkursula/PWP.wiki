@@ -116,15 +116,15 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name           | Resource url | Resource description |
 |:------------------------:|:------------:|:--------------------:|
-|Transaction               |/api/transactions/{transaction}/|Single transaction item|
-|Transactions              |/api/transactions/|All transactions|
-|User                      |/api/users/{user}/|Single user|
-|Users                     |/api/users/|Collection of all users|
-|BankAccount               |/api/bankaccounts/{bankaccount}/|Single bank account|
-|BankAccounts              |/api/bankaccounts|Collection of all bank accounts|
-|Category                  |/api/categories/{category}/|Single category|
-|Categories                |/api/categories/|Collection of all categories|
-|User transactions         |/api/{user}/transactions/|Transactions made by user|
+|Transaction item|/api/transactions/{transaction}/|Single transaction item|
+|Transaction collection|/api/transactions/|All transactions|
+|User item|/api/users/{user}/|Single user|
+|User collection|/api/users/|Collection of all users|
+|BankAccount item|/api/bankaccounts/{bankaccount}/|Single bank account|
+|BankAccount collection|/api/bankaccounts|Collection of all bank accounts|
+|Category item|/api/categories/{category}/|Single category|
+|Category collection|/api/categories/|Collection of all categories|
+|Transactions by user|/api/{user}/transactions/|Transactions made by user|
 |Transactions with category|/api/{category}/transactions/|Transactions by category|
 
 :pencil2: *Draw here your state machine diagram*
