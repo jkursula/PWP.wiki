@@ -170,8 +170,8 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Transaction item||||||
-|Transaction collection||||||
+|Transaction item|X|X|-|-|X|
+|Transaction collection|X|-|-|X|X|
 |User item||||||
 |User collection||||||
 |BankAccount item||||||
