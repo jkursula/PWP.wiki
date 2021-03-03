@@ -170,16 +170,16 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Transaction item|X|X|-|-|X|
+|Transaction item|X|X|-|X|X|
 |Transaction collection|X|-|-|X|X|
-|User item||||||
-|User collection||||||
-|BankAccount item||||||
-|BankAccount collection||||||
-|Category item||||||
-|Category collection||||||
-|Transactions by user         ||||||
-|Transactions in category||||||
+|User item|X|X|-|X|X|
+|User collection|X|X|-|-|-|
+|BankAccount item|X|X|-|X|X|
+|BankAccount collection|X|X|-|-|-|
+|Category item|X|X|-|X|X|
+|Category collection|X|X|-|-|-|
+|Transactions by user|X|X|-|X|X|
+|Transactions in category|X|X|-|X|X|
 
 
 
