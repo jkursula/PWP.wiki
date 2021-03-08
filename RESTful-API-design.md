@@ -124,8 +124,8 @@ You can get a maximum of 2.5 points after completing this section.
 |BankAccount collection|/api/bankaccounts|Collection of all bank accounts|
 |Category item|/api/categories/{category}/|Single category|
 |Category collection|/api/categories/|Collection of all categories|
-|Transactions by user|/api/{user}/transactions/|Transactions made by user|
-|Transactions in category|/api/{category}/transactions/|Transactions by category|
+|Transactions by user|/api/users/{user}/transactions/|Transactions made by user|
+|Transactions in category|/api/categories/{category}/transactions/|Transactions by category|
 
 :pencil2: *Draw here your state machine diagram*
 
