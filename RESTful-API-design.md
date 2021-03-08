@@ -306,7 +306,7 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: 
 Evaluation in terms of...
-... addressability:
+... addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed)
 
 ... uniform interface:
 
@@ -319,6 +319,6 @@ Evaluation in terms of...
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|DL3 preparation|Tapio Kursula|3H| 
-|DL3 preparation|Teemu Ikävalko|3H| 
-|DL3 preparation|Essi Passoja|3H| 
+|DL3 preparation|Tapio Kursula|6H| 
+|DL3 preparation|Teemu Ikävalko|6H| 
+|DL3 preparation|Essi Passoja|6H| 
