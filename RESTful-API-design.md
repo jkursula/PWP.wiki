@@ -304,7 +304,15 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+Evaluation in terms of...
+... addressability:
+
+... uniform interface:
+
+... connectedness:
+
+... statelessness:
 
 
 
