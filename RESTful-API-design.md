@@ -305,17 +305,17 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: 
-Evaluation in terms of...
+Evaluation in terms of:
 
-... addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed)
+<li> addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed)
 
 
 
 <li> uniform interface:
 
-... connectedness:
+<li> connectedness:
 
-... statelessness:
+<li> statelessness:
 
 
 
