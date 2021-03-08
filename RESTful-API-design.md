@@ -311,7 +311,7 @@ Evaluation in terms of:
 
 ???
 
-<li> uniform interface: (GET PUT POST DELETE are used (ROA)
+<li> uniform interface: (GET PUT POST DELETE are used (ROA). GET=Returns the resource representation. PUT=Changes the state of the resource. Creates a new resource when the URL is known. POST=Create subordinate resources (URL not known beforehand). Appends information to the current resource state. DELETE=Deletes resource information from the server.)
 
 In our API we are using ROA, so GET, PUT, POST and DELETE are present in the code.
 
