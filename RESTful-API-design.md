@@ -307,11 +307,13 @@ You can get a maximum of 8.0 points in this section:
 :pencil2: 
 Evaluation in terms of:
 
-<li> addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed)
+<li> addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed. Example: "I can send this URI by email, and the receiver can copy the URI to his browser")
 
+???
 
+<li> uniform interface: (GET PUT POST DELETE are used (ROA)
 
-<li> uniform interface:
+In our API we are using ROA, so GET, PUT, POST and DELETE are present in the code.
 
 <li> connectedness:
 
