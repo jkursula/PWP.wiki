@@ -319,7 +319,7 @@ In our API we are using ROA, so GET, PUT, POST and DELETE are present in the cod
 
 <li> statelessness: (server doesn't store a state. client does(?)
 
-
+https://moodle.oulu.fi/mod/resource/view.php?id=297969
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
