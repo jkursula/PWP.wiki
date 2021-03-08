@@ -317,7 +317,7 @@ In our API we are using ROA, so GET, PUT, POST and DELETE are present in the cod
 
 <li> connectedness:
 
-<li> statelessness:
+<li> statelessness: (server doesn't store a state. client does(?)
 
 
 
