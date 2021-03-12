@@ -322,7 +322,7 @@ In our API we are using ROA, so GET, PUT, POST and DELETE are present in the cod
 
 https://moodle.oulu.fi/mod/resource/view.php?id=297969
 
-## Our answer:
+### Answer:
 
 <strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results.
  
