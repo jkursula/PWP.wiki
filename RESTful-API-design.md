@@ -322,11 +322,14 @@ In our API we are using ROA, so GET, PUT, POST and DELETE are present in the cod
 
 https://moodle.oulu.fi/mod/resource/view.php?id=297969
 
-##Our answer:
+## Our answer:
 
-<strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results. 
+<strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results.
+ 
 <strong>Uniform interface:</strong> GET, POST, PUT and DELETE methods are to be used to access and modify resource on the API.
+
 <strong>Connectedness:</strong> As seen in the Apiary documentation resource representation contains links to other resources and these link contains information about the relation among resources and information about how the linked resources can be accessed.
+
 <strong> Statelessness:</strong> API does not store any information about clients.
 
 ## Resources allocation 
