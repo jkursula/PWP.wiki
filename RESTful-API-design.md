@@ -305,7 +305,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: ### Answer:
+:pencil2:
 
 <strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results.
  
