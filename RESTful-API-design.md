@@ -316,9 +316,9 @@ Evaluation in terms of:
 
 In our API we are using ROA, so GET, PUT, POST and DELETE are present in the code.
 
-<li> connectedness:
+<li> connectedness: Resource representation MUST contain linkst to other resources. Links must include The relation among resources and optionally information how to access linked resourses.
 
-<li> statelessness: (server doesn't store a state. client does(?)
+<li> statelessness: (server doesn't store a state. client does(?) for example client cannot ask for previous or next picture and must ask picture 3 or 4 respectively
 
 https://moodle.oulu.fi/mod/resource/view.php?id=297969
 
