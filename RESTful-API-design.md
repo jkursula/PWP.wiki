@@ -305,24 +305,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 
-:pencil2: 
-Evaluation in terms of:
-
-<li> addressability: (Exposes the interesting aspects of its data set as resources. Each resource is exposed using its URI. The URI can be copied, pasted and distributed. Example: "I can send this URI by email, and the receiver can copy the URI to his browser")
-
-???
-
-<li> uniform interface: (GET PUT POST DELETE are used (ROA). GET=Returns the resource representation. PUT=Changes the state of the resource. Creates a new resource when the URL is known. POST=Create subordinate resources (URL not known beforehand). Appends information to the current resource state. DELETE=Deletes resource information from the server.)
-
-In our API we are using ROA, so GET, PUT, POST and DELETE are present in the code.
-
-<li> connectedness: Resource representation MUST contain linkst to other resources. Links must include The relation among resources and optionally information how to access linked resourses.
-
-<li> statelessness: (server doesn't store a state. client does(?) for example client cannot ask for previous or next picture and must ask picture 3 or 4 respectively
-
-https://moodle.oulu.fi/mod/resource/view.php?id=297969
-
-### Answer:
+:pencil2: ### Answer:
 
 <strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results.
  
