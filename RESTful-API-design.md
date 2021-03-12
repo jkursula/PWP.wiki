@@ -257,7 +257,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-
+[Link to documentation](https://app.apiary.io/perfectlybalancedabudgetingtool/editor)
 
 ## REST conformance
 
@@ -316,11 +316,18 @@ Evaluation in terms of:
 
 In our API we are using ROA, so GET, PUT, POST and DELETE are present in the code.
 
-<li> connectedness: Resource representation MUST contain links to other resources. Links must include The relation among resources and optionally information how to access linked resources.
+<li> connectedness: Resource representation MUST contain linkst to other resources. Links must include The relation among resources and optionally information how to access linked resourses.
 
-<li> statelessness: (refers to application state, not resource state! server doesn't store a state. client does(?) for example client cannot ask for previous or next picture but must ask picture 3 or 4 respectively
+<li> statelessness: (server doesn't store a state. client does(?) for example client cannot ask for previous or next picture and must ask picture 3 or 4 respectively
 
 https://moodle.oulu.fi/mod/resource/view.php?id=297969
+
+##Our answer:
+
+<strong>Addressability:</strong> API uses URI descriptors which are not client independent and point to single collection or resource on the api. Therefore these resources can be copied from browser to browser for example and give the same results. 
+<strong>Uniform interface:</strong> GET, POST, PUT and DELETE methods are to be used to access and modify resource on the API.
+<strong>Connectedness:</strong> As seen in the Apiary documentation resource representation contains links to other resources and these link contains information about the relation among resources and information about how the linked resources can be accessed.
+<strong> Statelessness:</strong> API does not store any information about clients.
 
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
