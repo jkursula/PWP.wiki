@@ -311,7 +311,7 @@ You can get a maximum of 8.0 points in this section:
  
 <strong>Uniform interface:</strong> GET, POST, PUT and DELETE methods are to be used to access and modify resource on the API.
 
-<strong>Connectedness:</strong> As seen in the Apiary documentation resource representation contains links to other resources and these link contains information about the relation among resources and information about how the linked resources can be accessed.
+<strong>Connectedness:</strong> As seen in the Apiary documentation resource representation contains links to other resources and these links contain information about the relation among resources and information about how the linked resources can be accessed.
 
 <strong> Statelessness:</strong> API does not store any information about clients.
 
