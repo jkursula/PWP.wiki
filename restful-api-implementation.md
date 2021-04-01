@@ -76,6 +76,19 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+|**Resource name**| **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|Transaction item|X|X|-|-|X|
+|Transaction collection|X|-|-|X|-|
+|User item|X|X|-|-|X|
+|User collection|X|-|-|X|-|
+|BankAccount item|X|X|-|-|X|
+|BankAccount collection|X|-|-|X|-|
+|Category item|X|X|-|-|X|
+|Category collection|X|-|-|X|-|
+|Transactions by user|X|-|-|X|-|
+|Transactions in category|X|-|-|X|-|
+
 
 
 ## Resources implementation
