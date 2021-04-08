@@ -78,11 +78,13 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: 
 ### Tapio
-*Write here *
+Write here 
+
 ### Essi
-* Write here *
+Write here 
+
 ### Teemu
-*Write here*
+Write here
 
 
 ## Lessons learnt
@@ -121,7 +123,14 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
+### Tapio
+Write here 
 
+### Essi
+Write here 
+
+### Teemu
+Write here
 
 
 ## Comments about the project
@@ -160,7 +169,14 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+### Tapio
+Write here 
 
+### Essi
+Write here 
+
+### Teemu
+Write here
 
 
 ## Comments about the course
@@ -198,7 +214,14 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+### Tapio
+Write here 
 
+### Essi
+Write here 
+
+### Teemu
+Write here
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
