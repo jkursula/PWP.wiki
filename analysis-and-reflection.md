@@ -76,8 +76,13 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
-
+:pencil2: 
+### Tapio
+*Write here *
+### Essi
+* Write here *
+### Teemu
+*Write here*
 
 
 ## Lessons learnt
