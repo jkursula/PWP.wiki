@@ -226,8 +226,8 @@ Write here
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+|Analysis and reflection|Teemu Ikävalko|HH| 
+|Analysis and reflection|Tapio Kursula|HH| 
+|Analysis and reflection|Essi Passoja|HH| 
 |||| 
 |||| 
