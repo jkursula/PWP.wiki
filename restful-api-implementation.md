@@ -78,13 +78,13 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 |**Resource name**| **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Transaction item|X|X|-|-|X|
+|Transaction item|X||-|-|X|
 |Transaction collection|X|-|-|X|-|
 |User item|X|X|-|-|X|
 |User collection|X|-|-|X|-|
 |BankAccount item|X|X|-|-|X|
 |BankAccount collection|X|-|-|X|-|
-|Category item|X|X|-|-|X|
+|Category item|X||-|-|X|
 |Category collection|X|-|-|X|-|
 
 
