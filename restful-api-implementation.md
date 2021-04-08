@@ -86,8 +86,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 |BankAccount collection|X|-|-|X|-|
 |Category item|X|X|-|-|X|
 |Category collection|X|-|-|X|-|
-|Transactions by user|X|-|-|X|-|
-|Transactions in category|X|-|-|X|-|
+
 
 
 
