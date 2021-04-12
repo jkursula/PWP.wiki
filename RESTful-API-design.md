@@ -257,7 +257,7 @@ You can get a maximum of 13.75 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-[Link to documentation](https://app.apiary.io/perfectlybalancedabudgetingtool/)
+[Link to documentation](https://perfectlybalancedabudgetingtool.docs.apiary.io)
 
 ## REST conformance
 
