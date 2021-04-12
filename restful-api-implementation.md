@@ -213,7 +213,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Implementation|Teemu Ikävalko|19| 
+|Implementation|Teemu Ikävalko|20| 
 |Implementation|Tapio Kursula|HH| 
 |Implementation|Essi Passoja|HH| 
 |||| 
