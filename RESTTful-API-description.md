@@ -182,9 +182,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2:  
-1. A company accountant fills a form to report a new outgoing transaction. The accountant can also specify possible subcategory for outgoing transactions.
+1. Web browser. 
 
-2. The line manager makes a report of the total planned expenditure for the next 30 days.
+2. Mobile application
 
 
 
