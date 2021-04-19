@@ -233,7 +233,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 Sage accounting API offers different topics for the user, such as Chart of Accounts [3], which stores common properties for one or more ledger accounts. This is similar to our API, as our API allows the user to categorize the transactions that were saved to the database and then view the transactions under the same category.
 
 [1] https://www.programmableweb.com/api/sage-accounting-rest-api-v31
+
 [2] https://www.redhat.com/en/topics/api/what-is-a-rest-api
+
 [3] https://developer.sage.com/api/accounting/api/
 
 
