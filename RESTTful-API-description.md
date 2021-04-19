@@ -182,7 +182,7 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2:  
-1. Web browser client can use all parts of the API, so in addition to viewing (GET) all transactions, it can also add (PUT), edit (POST) and delete the parts of the API where they are made possible. The web browser client exists so that the user can use all of the features in the API.
+1. Web browser client can use all parts of the API, so in addition to viewing (GET) all transactions, it can also add (PUT), edit (POST) and delete the parts of the API where they are made possible. The web browser client exists so that the user can use all of the APIs features.
 
 2. Mobile application is a lighter version of the API, and it includes only viewing (GET) the transactions or adding a transaction. Mobile application client exists so that the user can quickly and easily do the most basic functions of the API. 
 
