@@ -91,7 +91,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: Using this API multiple users can log incomes and outgoings to a single bank account, i.e. a company/organization bank account. It is not necessary to install a program to use this API, it can be accessed through a web browser. The users can make reports of total cash flow over a period of time. All transactions can be divided into subcategories, such as salaries, transportation, etc.
+:pencil2: Using this API multiple users can log incomes and outgoings to a single bank account, i.e. a company/organization bank account. It is not necessary to install a program to use this API, it can be accessed through a web browser or a mobile phone (application). The users can make reports of total cash flow over a period of time. All transactions can be divided into subcategories, such as salaries, transportation, etc.
 
 ## Main concepts and relations
 ---
@@ -228,13 +228,13 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: Sage accounting API is an accounting API, which allows users to access different accounting features, which can be then integrated into their business applications. Sage API is a REST API [1], so it uses web services and therefore the web service needs to offer application access to its resources in text format, as well as provide support for reading and modification of the resources. REST APIs are useful for fetching information from other sources, in this case the wanted accounting information from the
-database, similarly as in our project. Sage accounting API offers different topics for the user, such as Chart of Accounts [2], which stores common properties for one or more ledger accounts. An example of using CoA is when the
-accountant needs to find a certain account that was changed after a certain date, using the query parameter updated_or_created_since.
+:pencil2: Sage accounting API is an accounting API, which allows users to access different accounting features, which can be then integrated into their business applications. Sage API is a REST API [1], which makes it useful for fetching information from other sources, in this case the wanted accounting information from the database, similarly as in our project. REST API is good for communicating with a computer or system to get the wanted information or perform a function. [2] 
+
+Sage accounting API offers different topics for the user, such as Chart of Accounts [3], which stores common properties for one or more ledger accounts. This is similar to our API, as our API allows the user to categorize the transactions that were saved to the database and then view the transactions under the same category.
 
 [1] https://www.programmableweb.com/api/sage-accounting-rest-api-v31
-
-[2] https://developer.sage.com/api/accounting/api/
+[2] https://www.redhat.com/en/topics/api/what-is-a-rest-api
+[3] https://developer.sage.com/api/accounting/api/
 
 
 ## Resources allocation
@@ -242,4 +242,4 @@ accountant needs to find a certain account that was changed after a certain date
 |:------: |:----------:|:----------------:|
 |DL1 preparation|Teemu Ikävalko|2H| 
 |DL1 preparation|Tapio Kursula|2H| 
-|DL1 preparation|Essi Passoja|2H| 
+|DL1 preparation|Essi Passoja|3H| 
