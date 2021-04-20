@@ -275,6 +275,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|:----------------:|
 |Client design and implementation|Tapio Kursula|HH| 
 |Client design and implementation|Essi Passoja|HH| 
-|Client design and implementation|Teemu Ikävalko|HH| 
+|Client design and implementation|Teemu Ikävalko|12| 
 |||| 
 |||| 
