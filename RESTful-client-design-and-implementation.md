@@ -77,7 +77,7 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Using this client it is possible to log and keep track of transactions of various users of the API. It is also possible to create new users, bank accounts, categories and to modify and delete them. The application can be used by a business or a private consumer for tracking expenses and categorizing them. 
 
 ### Functional requirements
 
