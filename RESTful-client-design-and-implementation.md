@@ -116,7 +116,7 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: [[https://github.com/jkursula/PWP/blob/master/images/usecaseman.png|alt=kuva]]
 
 
 
