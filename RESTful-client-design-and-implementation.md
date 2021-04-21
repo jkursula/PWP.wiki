@@ -155,7 +155,12 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+
+Sketch of the browser version:
+
+Sketch of the mobile version:
+[[https://github.com/jkursula/PWP/blob/master/images/mobiiliversio.PNG|alt=kuva]]
 
 ### Screen workflow
 
