@@ -214,7 +214,7 @@ In this section you can get a maximum of <strong>12</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Implementation|Teemu Ikävalko|20| 
-|Implementation|Tapio Kursula|HH| 
+|Implementation|Tapio Kursula|20| 
 |Implementation|Essi Passoja|10| 
 |||| 
 
