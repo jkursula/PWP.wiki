@@ -281,7 +281,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client design and implementation|Tapio Kursula|HH| 
+|Client design and implementation|Tapio Kursula|6| 
 |Client design and implementation|Essi Passoja|HH| 
 |Client design and implementation|Teemu Ikävalko|12| 
 |||| 
