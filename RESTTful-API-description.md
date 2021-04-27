@@ -232,7 +232,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: Sage accounting API is an accounting API, which allows users to access different accounting features, which can be then integrated into their business applications. Sage API is a REST API [1], which makes it useful for fetching information from other sources, in this case the wanted accounting information from the database, similarly as in our project. REST API is good for communicating with a computer or system to get the wanted information or perform a function. [2] 
 
-Sage accounting API offers different topics for the user, such as Chart of Accounts [3], which stores common properties for one or more ledger accounts. This is similar to our API, as our API allows the user to categorize the transactions that were saved to the database and then view the transactions under the same category.
+Sage accounting API offers the developers different application possibilities, such as Chart of Accounts [3], which stores common properties for one or more ledger accounts. Our API has similar features, as it can be used for an accounting application, which allows the user to view their transactions and give them categories.
 
 [1] https://www.programmableweb.com/api/sage-accounting-rest-api-v31
 
@@ -244,6 +244,6 @@ Sage accounting API offers different topics for the user, such as Chart of Accou
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|DL1 preparation|Teemu Ikävalko|2H| 
-|DL1 preparation|Tapio Kursula|2H| 
-|DL1 preparation|Essi Passoja|3H| 
+|DL1 preparation|Teemu Ikävalko|3H| 
+|DL1 preparation|Tapio Kursula|3H| 
+|DL1 preparation|Essi Passoja|4H| 
