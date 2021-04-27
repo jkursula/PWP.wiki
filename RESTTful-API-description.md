@@ -91,7 +91,9 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: Using this API multiple users can log incomes and outgoings to a single bank account, i.e. a company/organization bank account. It is not necessary to install a program to use this API, it can be accessed through a web browser or a mobile phone (application). The users can make reports of total cash flow over a period of time. All transactions can be divided into subcategories, such as salaries, transportation, etc.
+:pencil2: Using this API multiple users can log incoming and outgoing payments to a single bank account. The bank account can be private or company account, meaning that the bank account can have one or more users. The users can make reports of total cash flow over a period of time. All transactions can be assigned into categories, such as salaries, transportation, etc. Therefore the API is a useful tool for tracking the transactions.
+
+Accounting applications are useful for everyone, as banking is part of people's everyday lives in modern society. Thus there are a lot of potential customers for the applications that provide users possibilities to keep account of their transactions. From a developer point of view, using the API provides an easy way to build the accounting application. 
 
 ## Main concepts and relations
 ---
