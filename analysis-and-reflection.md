@@ -113,9 +113,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
-:pencil2: *Write here your text*
+:pencil2: We managed to fully utilize what we learned during the course to the project and we were also able to follow the schedule very efficiently. Overall we consider that the course went on quite smoothly and successfully, so we are not able to define any major things we would do differently. If there was more time or the course would be larger as a whole, it would be nice to take the project even further and add more details to the work (along with the suggestions we made in the previous question). 
 
 ## Comments about the project
 
@@ -152,7 +150,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: The Lovelace exercises gave a nice base for all stages in the project, so we didn't find anything too hard in particular. The API implementation was specifically easy after doing the exercises, as we were able to implement the responses there into the project. The design phase was also quite easy but it would be easier later in the future as the understanding of APIs and clients has grown. Client implementation we would consider the most difficult part of the project as none of us was previously familiar with JavaScript. 
 
 ## Comments about the course
 
@@ -188,13 +186,15 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: JavaScript part might still need a little more fleshing out, as it is probably quite unfamiliar for a lot of students. Also smaller exercises before the end exercise could be useful for smoothly introducing JavaScript.
+
+As said previously, the Lovelace exercises provided otherwise a very good base for making the project and the checker in Lovelace was working well and was mostly providing useful feedback while doing the exercises.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Analysis and reflection|Teemu Ikävalko|HH| 
-|Analysis and reflection|Tapio Kursula|HH| 
-|Analysis and reflection|Essi Passoja|HH| 
+|Analysis and reflection|Teemu Ikävalko|2| 
+|Analysis and reflection|Tapio Kursula|2| 
+|Analysis and reflection|Essi Passoja|2| 
 |||| 
 |||| 
