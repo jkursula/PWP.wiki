@@ -76,16 +76,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: 
-### Tapio
-Write here 
+:pencil2: We could implement more features for users in the API, such as show all transactions for a specific user or show all transactions in a category. This way the user could find more information about their expenditures and the API would offer more possibilities for the development of the client and the application.
 
-### Essi
-Write here 
-
-### Teemu
-Write here
-
+The client's user interface could be made more user friendly and we could take the usability into consideration (which we are not, at the moment). This way the application (and thus API) would become more interesting and desirable to customers. The client is partially static as the client has the entry point hard coded. This could be changed and thus implement the client as fully dynamic. However, the client can be considered mostly dynamic as it is.
 
 ## Lessons learnt
 
@@ -123,15 +116,6 @@ Discuss in this section the things that you would have done differently if you s
 
 
 :pencil2: *Write here your text*
-### Tapio
-Write here 
-
-### Essi
-Write here 
-
-### Teemu
-Write here
-
 
 ## Comments about the project
 
@@ -169,15 +153,6 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
-### Tapio
-Write here 
-
-### Essi
-Write here 
-
-### Teemu
-Write here
-
 
 ## Comments about the course
 
@@ -214,14 +189,6 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
-### Tapio
-Write here 
-
-### Essi
-Write here 
-
-### Teemu
-Write here
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
